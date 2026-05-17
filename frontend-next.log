@@ -1,0 +1,47 @@
+
+[2026-05-15 19:35:04] [SYSTEM] GoNode Engine Starting for Project: frontend-next...
+[2026-05-15 19:35:04] [SYSTEM] NPM environment detected. Ensuring build...
+
+> nextjs-dummy@0.1.0 build
+> next build
+
+   ▲ Next.js 15.5.18
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully in 2.0s
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/4) ...
+   Generating static pages (1/4) 
+   Generating static pages (2/4) 
+   Generating static pages (3/4) 
+ ✓ Generating static pages (4/4)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                 Size  First Load JS
+┌ ○ /                                      123 B         102 kB
+└ ○ /_not-found                            992 B         103 kB
++ First Load JS shared by all             102 kB
+  ├ chunks/255-4f84124391a7dac4.js       46.2 kB
+  ├ chunks/4bd1b696-c023c6e3521b1417.js  54.2 kB
+  └ other shared chunks (total)           1.9 kB
+
+
+○  (Static)  prerendered as static content
+
+[2026-05-15 19:35:24] [SYSTEM] App launched with command: npm start
+[2026-05-15 19:35:24] [INFO] 
+[2026-05-15 19:35:24] [INFO] > nextjs-dummy@0.1.0 start
+[2026-05-15 19:35:24] [INFO] > next start
+[2026-05-15 19:35:24] [INFO] 
+[2026-05-15 19:35:25] [ERROR]  ⨯ Failed to start server
+[2026-05-15 19:35:25] [ERROR] Error: listen EADDRINUSE: address already in use :::3000
+[2026-05-15 19:35:25] [ERROR]     at <unknown> (Error: listen EADDRINUSE: address already in use :::3000)
+[2026-05-15 19:35:25] [ERROR]     at new Promise (<anonymous>) {
+[2026-05-15 19:35:25] [ERROR]   code: 'EADDRINUSE',
+[2026-05-15 19:35:25] [ERROR]   errno: -98,
+[2026-05-15 19:35:25] [ERROR]   syscall: 'listen',
+[2026-05-15 19:35:25] [ERROR]   address: '::',
+[2026-05-15 19:35:25] [ERROR]   port: 3000
+[2026-05-15 19:35:25] [ERROR] }
